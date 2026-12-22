@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-US" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing and fee quote | Ledgerwise CPA (concept)</title>
+<meta name="description" content="Build a fixed fee quote for your 2026 tax return: W-2s, investments, rentals, self-employment and state returns. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F7F5EE">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="dbar"><div class="wrap"><span data-next-deadline><span class="l">Next tax deadline: </span><span class="s">Next: </span><b>Dec 31</b> · year-end moves · <b>9 days left</b></span><a href="tax-tools.html#deadlines">See all dates</a></div></div>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Ledgerwise CPA, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 48" width="236" height="48"><rect x="1" y="4" width="40" height="40" rx="3" fill="#0B6B4C"/><path d="M9 14h24M9 22h24M9 30h24" stroke="#5FA889" stroke-width="1.4"/><path d="M15 9v30" stroke="#F3DD55" stroke-width="1.4"/><path d="M12 25l6 6 13-15" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="square"/><path d="M9 37h24M9 40h24" stroke="#fff" stroke-width="1.4"/><text x="52" y="31" font-family="Newsreader, Georgia, serif" font-size="27" font-weight="600" fill="#13221C" textLength="128" lengthAdjust="spacingAndGlyphs">Ledgerwise</text><text x="187" y="30" font-family="IBM Plex Mono, Consolas, monospace" font-size="12.5" font-weight="500" fill="#0B6B4C" textLength="34" lengthAdjust="spacingAndGlyphs">CPA</text><path d="M187 35h34M187 38.5h34" stroke="#0B6B4C" stroke-width="1.3"/></svg>
+</a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="services.html">Services</a><a href="pricing.html" aria-current=page>Pricing</a><a href="tax-tools.html">Tax tools</a><a href="insights.html">Insights</a><a href="about.html">About</a></nav>
+    <div class="head-r"><span class="tel">(208) 555-0147</span><a class="btn" href="book.html">Book a call</a></div>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-head ledger"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Pricing</p><h1>A fixed fee, <em>before</em> we start.</h1><p class="lead">Add what applies to you. The tape on the right is the fee we'd quote, line by line. No hourly surprises, no per-form fine print.</p></div></section>
+<section class="sec" style="padding-top:60px"><div class="wrap quote"><form id="quote" onsubmit="return false">
+  <input type="hidden" data-item="Federal + Idaho return" data-price="295">
+  <fieldset class="q-group"><legend>Income</legend>
+    <div class="q-row"><div><b>W-2 forms</b><small>Two are included in the base fee</small></div><div class="stepper" data-min="0" data-max="12"><button type="button" data-step="-1" aria-label="Fewer: W-2 forms">−</button><output data-item="Extra W-2s" data-price="20" data-free="2" value="2" aria-label="W-2 forms">2</output><button type="button" data-step="1" aria-label="More: W-2 forms">+</button></div></div>
+    <div class="q-row"><div><b>Brokerage and 1099 statements</b><small>Investments, interest over $1,500, crypto exchanges</small></div><div class="stepper" data-min="0" data-max="15"><button type="button" data-step="-1" aria-label="Fewer: Brokerage and 1099 statements">−</button><output data-item="Investment statements" data-price="35" data-free="0" value="0" aria-label="Brokerage and 1099 statements">0</output><button type="button" data-step="1" aria-label="More: Brokerage and 1099 statements">+</button></div></div>
+    <div class="q-row"><div><b>Rental properties</b><small>Includes depreciation schedules</small></div><div class="stepper" data-min="0" data-max="10"><button type="button" data-step="-1" aria-label="Fewer: Rental properties">−</button><output data-item="Rental properties" data-price="225" data-free="0" value="0" aria-label="Rental properties">0</output><button type="button" data-step="1" aria-label="More: Rental properties">+</button></div></div>
+    <div class="q-row"><div><b id="q-sch-l">Self-employment income</b><small>Freelance, gig or sole-proprietor income (Schedule C)</small></div><span class="toggle"><input type="checkbox" id="q-sch" data-item="Self-employment (Sch. C)" data-price="350" aria-labelledby="q-sch-l"><span></span></span></div>
+    <div class="q-row"><div><b id="q-sale-l">Sold a home, stock options or crypto</b><small>Sales that need cost-basis work</small></div><span class="toggle"><input type="checkbox" id="q-sale" data-item="Sales and basis work" data-price="120" aria-labelledby="q-sale-l"><span></span></span></div></fieldset>
+  <fieldset class="q-group"><legend>Deductions and credits</legend>
+    <div class="q-row"><div><b id="q-item-l">Itemized deductions</b><small>Mortgage interest, state taxes and gifts above the standard deduction</small></div><span class="toggle"><input type="checkbox" id="q-item" data-item="Itemized deductions (Sch. A)" data-price="95" aria-labelledby="q-item-l"><span></span></span></div>
+    <div class="q-row"><div><b id="q-cred-l">Dependents, childcare or college credits</b><small>Child tax credit, dependent care, education credits</small></div><span class="toggle"><input type="checkbox" id="q-cred" data-item="Credits worksheet" data-price="40" aria-labelledby="q-cred-l"><span></span></span></div></fieldset>
+  <fieldset class="q-group"><legend>Other</legend>
+    <div class="q-row"><div><b>Extra state returns</b><small>If you lived or worked in another state</small></div><div class="stepper" data-min="0" data-max="5"><button type="button" data-step="-1" aria-label="Fewer: Extra state returns">−</button><output data-item="Extra state returns" data-price="95" data-free="0" value="0" aria-label="Extra state returns">0</output><button type="button" data-step="1" aria-label="More: Extra state returns">+</button></div></div>
+    <div class="q-row"><div><b id="q-rush-l">Rush service</b><small>Filed within five business days of getting everything</small></div><span class="toggle"><input type="checkbox" id="q-rush" data-item="Rush service" data-price="150" aria-labelledby="q-rush-l"><span></span></span></div></fieldset>
+</form>
+<aside class="receipt"><div class="tape"><div class="t-head"><span>YOUR QUOTE</span><span>TAX YEAR 2026</span></div><ol id="q-lines" aria-live="polite"></ol><ol><li class="tot"><span>Fixed fee</span><span id="q-total">$295.00</span></li></ol></div>
+  <a class="btn" id="q-book" href="book.html?type=dropoff">Book with this quote <span class="arr" aria-hidden="true">→</span></a>
+  <p class="fine">A sample quote on a concept website. Business returns and bookkeeping are priced on the <a href="services.html#business">services page</a>.</p></aside></div></section>
+<section class="sec alt-bg"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Compare</span><h2>What every return <em>includes</em></h2></div></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">Included</th><th scope="col">Ledgerwise</th><th scope="col">Typical tax software</th><th scope="col">Typical storefront preparer</th></tr></thead><tbody>
+<tr><th scope="row">Prepared by a CPA</th><td class="yes">Yes</td><td>No, you prepare it</td><td>Sometimes</td></tr><tr><th scope="row">Second-person review</th><td class="yes">Every return</td><td>No</td><td>Rarely</td></tr><tr><th scope="row">Fee known before you start</th><td class="yes">Yes, fixed</td><td>Upgrades at checkout</td><td>Often per form</td></tr><tr><th scope="row">Review call before filing</th><td class="yes">Yes</td><td>No</td><td>Sometimes</td></tr><tr><th scope="row">IRS letter help for 3 years</th><td class="yes">Included</td><td>Paid add-on</td><td>Paid add-on</td></tr><tr><th scope="row">Year-round questions</th><td class="yes">Included</td><td>Chat queue</td><td>Seasonal office</td></tr>
+</tbody></table></div></div></section>
+<section class="sec"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Questions</span><h2>Fees, <em>plainly</em></h2></div></div><div class="faq"><details><summary>Is the quote really fixed?</summary><p>Yes. The quote is based on what you tell us. If we find something new (an extra rental, a K-1 that arrives in March), we tell you the added fee before doing the work, and you can say no.</p></details><details><summary>When do I pay?</summary><p>After your review call, before we e-file. We send an invoice by email; you can pay by bank transfer or card on that invoice. Nothing is charged on this website.</p></details><details><summary>Do you charge for questions during the year?</summary><p>No. Short questions by email or phone are included for clients. Planning work that needs real hours is quoted first.</p></details><details><summary>Can you file a prior year or amend a return?</summary><p>Yes. Prior-year returns cost the same as the current year. Amended returns start at $250.</p></details><details><summary>What if I get audited?</summary><p>If the IRS asks about a return we prepared, answering letters is included for three years. Full audit representation is quoted separately, at a discount for our clients.</p></details></div></div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="foot-logo" href="index.html" aria-label="Ledgerwise CPA"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 48" width="236" height="48"><rect x="1" y="4" width="40" height="40" rx="3" fill="#0B6B4C"/><path d="M9 14h24M9 22h24M9 30h24" stroke="#5FA889" stroke-width="1.4"/><path d="M15 9v30" stroke="#F3DD55" stroke-width="1.4"/><path d="M12 25l6 6 13-15" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="square"/><path d="M9 37h24M9 40h24" stroke="#fff" stroke-width="1.4"/><text x="52" y="31" font-family="Newsreader, Georgia, serif" font-size="27" font-weight="600" fill="#13221C" textLength="128" lengthAdjust="spacingAndGlyphs">Ledgerwise</text><text x="187" y="30" font-family="IBM Plex Mono, Consolas, monospace" font-size="12.5" font-weight="500" fill="#0B6B4C" textLength="34" lengthAdjust="spacingAndGlyphs">CPA</text><path d="M187 35h34M187 38.5h34" stroke="#0B6B4C" stroke-width="1.3"/></svg>
+</a><p class="about">Certified public accountants for Boise families and small businesses. Fixed fees, quoted before we start, and answers within one business day.</p></div>
+      <div><p class="foot-h">Services</p><ul><li><a href="services.html#individuals">Individual & family returns</a></li><li><a href="services.html#business">Small business tax</a></li><li><a href="services.html#bookkeeping">Monthly bookkeeping</a></li><li><a href="services.html#irs">IRS letters & representation</a></li></ul></div>
+      <div><p class="foot-h">Tools</p><ul><li><a href="tax-tools.html">2026 tax estimator</a></li><li><a href="tax-tools.html#deadlines">Deadline calendar</a></li><li><a href="checklist.html">Document checklist</a></li><li><a href="pricing.html">Fee quote</a></li></ul></div>
+      <div><p class="foot-h">Office</p><ul><li>2210 Fernwood Avenue, Suite 4</li><li>Boise, ID 83702</li><li>(208) 555-0147</li><li><a href="mailto:hello@ledgerwisecpa.com">hello@ledgerwisecpa.com</a></li><li>Mon–Fri 8:30 am–5 pm MT</li></ul></div>
+    </div>
+    <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=ledgerwise">Ember Codes</a>. Ledgerwise CPA is not a real business; people, fees, reviews and contact details are samples, and nothing here is tax advice. <a href="credits.html">Photo credits</a>.</span><span>&copy; <span id="year">2026</span> Ember Codes</span></div>
+  </div>
+</footer>
+<script type="application/json" id="deadlines-data">[{"date": "2026-12-31", "short": "year-end moves", "title": "Last day for 2026 charitable gifts and 401(k) deferrals"}, {"date": "2027-01-15", "short": "Q4 estimated tax", "title": "Fourth-quarter 2026 estimated tax payment"}, {"date": "2027-02-01", "short": "W-2s and 1099s due", "title": "W-2s and 1099-NECs due to workers and the IRS"}, {"date": "2027-03-15", "short": "S corp and partnership returns", "title": "S corporation and partnership returns (Forms 1120-S and 1065)"}, {"date": "2027-04-15", "short": "Tax Day", "title": "Individual returns (Form 1040) and Idaho returns, or an extension"}, {"date": "2027-06-15", "short": "Q2 estimated tax", "title": "Second-quarter 2027 estimated tax payment"}, {"date": "2027-09-15", "short": "Q3 estimated tax", "title": "Third-quarter 2027 estimated tax; extended business returns"}, {"date": "2027-10-15", "short": "extended returns", "title": "Extended individual returns (Form 1040)"}]</script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

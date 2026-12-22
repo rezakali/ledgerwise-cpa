@@ -1,0 +1,67 @@
+{
+ "ledger-wood.webp": {
+  "title": "Accounting book.jpg",
+  "creator": "Øyvind Holmstad",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Accounting_book.jpg",
+  "query": "accounting",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "boise.webp": {
+  "title": "Boise, Idaho 2021.jpg",
+  "creator": "Jyoni Shuler",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boise,_Idaho_2021.jpg",
+  "query": "Boise Idaho",
+  "size": [
+   1920,
+   1390
+  ]
+ },
+ "ledger-book.webp": {
+  "title": "Ledger.png",
+  "creator": "RaphaelQS",
+  "license": "cc0",
+  "license_version": "",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+  "query": "accounting",
+  "size": [
+   1706,
+   896
+  ]
+ },
+ "notebook.webp": {
+  "title": "Spiralbinderücken -- 2022 -- 9722.jpg",
+  "creator": "Dietmar Rabich",
+  "license": "cc by-sa 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9722.jpg",
+  "query": "notebook",
+  "size": [
+   1920,
+   1280
+  ]
+ },
+ "pens.webp": {
+  "title": "Items on a Wikipedian's office desk - 20060403.jpg",
+  "creator": "Shinealight.",
+  "license": "public domain",
+  "license_version": "",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Items_on_a_Wikipedian%27s_office_desk_-_20060403.jpg",
+  "query": "office desk",
+  "size": [
+   1920,
+   1280
+  ]
+ }
+}

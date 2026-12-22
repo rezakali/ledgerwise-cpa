@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-US" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a call | Ledgerwise CPA (concept)</title>
+<meta name="description" content="Book a free 15-minute intro call, a tax planning session or an IRS letter review with a sample Boise CPA firm. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F7F5EE">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="dbar"><div class="wrap"><span data-next-deadline><span class="l">Next tax deadline: </span><span class="s">Next: </span><b>Dec 31</b> · year-end moves · <b>9 days left</b></span><a href="tax-tools.html#deadlines">See all dates</a></div></div>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Ledgerwise CPA, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 48" width="236" height="48"><rect x="1" y="4" width="40" height="40" rx="3" fill="#0B6B4C"/><path d="M9 14h24M9 22h24M9 30h24" stroke="#5FA889" stroke-width="1.4"/><path d="M15 9v30" stroke="#F3DD55" stroke-width="1.4"/><path d="M12 25l6 6 13-15" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="square"/><path d="M9 37h24M9 40h24" stroke="#fff" stroke-width="1.4"/><text x="52" y="31" font-family="Newsreader, Georgia, serif" font-size="27" font-weight="600" fill="#13221C" textLength="128" lengthAdjust="spacingAndGlyphs">Ledgerwise</text><text x="187" y="30" font-family="IBM Plex Mono, Consolas, monospace" font-size="12.5" font-weight="500" fill="#0B6B4C" textLength="34" lengthAdjust="spacingAndGlyphs">CPA</text><path d="M187 35h34M187 38.5h34" stroke="#0B6B4C" stroke-width="1.3"/></svg>
+</a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="tax-tools.html">Tax tools</a><a href="insights.html">Insights</a><a href="about.html">About</a></nav>
+    <div class="head-r"><span class="tel">(208) 555-0147</span><a class="btn" href="book.html">Book a call</a></div>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-head ledger"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Book</p><h1>Pick a time. <em>We'll</em> do the rest.</h1><p class="lead">Choose what you need and when. Times are Mountain Time. You'll get a confirmation and a calendar file straight away.</p></div></section>
+<section class="sec" style="padding-top:60px"><div class="wrap book"><div>
+<form id="booking" novalidate>
+  <p class="warn" id="quote-note" hidden>Your quote from the pricing page: <b></b></p>
+  <fieldset class="step"><legend><span class="n">1</span>What do you need?</legend><div class="types"><label><input type="radio" name="type" value="intro" checked><span class="box"><span class="pr">Free</span><b>Free intro call</b><small>15 minutes · Questions, a quote, a plan</small></span></label><label><input type="radio" name="type" value="planning"><span class="box"><span class="pr">$450</span><b>Tax planning session</b><small>60 minutes · Lower next year's bill</small></span></label><label><input type="radio" name="type" value="dropoff"><span class="box"><span class="pr">In your fee</span><b>Return review meeting</b><small>30 minutes · Go over your documents</small></span></label><label><input type="radio" name="type" value="irs"><span class="box"><span class="pr">$350 flat</span><b>IRS letter review</b><small>30 minutes · Bring the letter</small></span></label></div></fieldset>
+  <fieldset class="step"><legend><span class="n">2</span>How should we meet?</legend><div class="types" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))"><label><input type="radio" name="format" value="Video call" checked><span class="box"><b>Video call</b><small>Link sent by email</small></span></label><label><input type="radio" name="format" value="Phone"><span class="box"><b>Phone</b><small>We call you</small></span></label><label><input type="radio" name="format" value="At our office"><span class="box"><b>At our office</b><small>Fernwood Ave, free parking</small></span></label></div></fieldset>
+  <fieldset class="step"><legend><span class="n">3</span>When?</legend><div class="days" role="group" aria-label="Day"></div><div class="slots" role="group" aria-label="Time"></div><p class="err" id="when-err" aria-live="polite"></p></fieldset>
+  <fieldset class="step" style="border:0"><legend><span class="n">4</span>Your details</legend>
+    <p class="warn"><span aria-hidden="true">⚠</span><span>Please don't type Social Security numbers or attach tax documents here. We'll send a secure upload link after the call.</span></p>
+    <div class="grid2"><label class="field"><span>Full name</span><input name="name" autocomplete="name" required aria-describedby="name-err"><span class="err" id="name-err"></span></label>
+    <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required aria-describedby="email-err"><span class="err" id="email-err"></span></label>
+    <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="phone-err" placeholder="(208) 555-0123"><span class="err" id="phone-err"></span></label>
+    <label class="field"><span>Are you a current client?</span><select name="client"><option>No, I'm new</option><option>Yes</option></select></label>
+    <label class="field full"><span>Anything we should know? <small>optional</small></span><textarea name="msg" rows="4"></textarea></label></div>
+    <button class="btn" type="submit">Confirm booking <span class="arr" aria-hidden="true">→</span></button></fieldset>
+</form>
+<div class="done" id="booked" hidden tabindex="-1"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#DCEBE3" stroke="#0B6B4C" stroke-width="3"/><path d="M24 41l11 11 22-24" fill="none" stroke="#0B6B4C" stroke-width="6" stroke-linecap="square"/></svg>
+  <h2>You're booked</h2><p>Reference <b id="b-ref" class="mono"></b> · <span id="b-when"></span></p><p style="color:var(--muted)">On a real site, a confirmation would go to <span id="b-email"></span>. This is a concept website, so nothing was sent and no appointment was made.</p>
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px"><button type="button" class="btn" id="b-ics">Add to calendar</button><a class="btn btn-line" href="checklist.html">Start your checklist</a></div></div>
+</div>
+<aside class="side-card" aria-live="polite"><h2>Your booking</h2><dl><dt>TYPE</dt><dd id="s-type"></dd><dt>LENGTH</dt><dd id="s-len"></dd><dt>FEE</dt><dd id="s-fee"></dd><dt>HOW</dt><dd id="s-how"></dd><dt>WHEN</dt><dd id="s-when"></dd></dl>
+  <div class="contact"><p><b>Rather call?</b></p><p class="mono">(208) 555-0147</p><p><a href="mailto:hello@ledgerwisecpa.com">hello@ledgerwisecpa.com</a></p><p style="color:var(--muted)">Mon–Fri 8:30 am–5 pm MT. Saturdays 9 am–1 pm from January 15 to April 15.</p></div></aside></div></section>
+<script type="application/json" id="types-data">{"intro": {"name": "Free intro call", "mins": 15, "fee": "Free"}, "planning": {"name": "Tax planning session", "mins": 60, "fee": "$450"}, "dropoff": {"name": "Return review meeting", "mins": 30, "fee": "In your fee"}, "irs": {"name": "IRS letter review", "mins": 30, "fee": "$350 flat"}}</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="foot-logo" href="index.html" aria-label="Ledgerwise CPA"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 48" width="236" height="48"><rect x="1" y="4" width="40" height="40" rx="3" fill="#0B6B4C"/><path d="M9 14h24M9 22h24M9 30h24" stroke="#5FA889" stroke-width="1.4"/><path d="M15 9v30" stroke="#F3DD55" stroke-width="1.4"/><path d="M12 25l6 6 13-15" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="square"/><path d="M9 37h24M9 40h24" stroke="#fff" stroke-width="1.4"/><text x="52" y="31" font-family="Newsreader, Georgia, serif" font-size="27" font-weight="600" fill="#13221C" textLength="128" lengthAdjust="spacingAndGlyphs">Ledgerwise</text><text x="187" y="30" font-family="IBM Plex Mono, Consolas, monospace" font-size="12.5" font-weight="500" fill="#0B6B4C" textLength="34" lengthAdjust="spacingAndGlyphs">CPA</text><path d="M187 35h34M187 38.5h34" stroke="#0B6B4C" stroke-width="1.3"/></svg>
+</a><p class="about">Certified public accountants for Boise families and small businesses. Fixed fees, quoted before we start, and answers within one business day.</p></div>
+      <div><p class="foot-h">Services</p><ul><li><a href="services.html#individuals">Individual & family returns</a></li><li><a href="services.html#business">Small business tax</a></li><li><a href="services.html#bookkeeping">Monthly bookkeeping</a></li><li><a href="services.html#irs">IRS letters & representation</a></li></ul></div>
+      <div><p class="foot-h">Tools</p><ul><li><a href="tax-tools.html">2026 tax estimator</a></li><li><a href="tax-tools.html#deadlines">Deadline calendar</a></li><li><a href="checklist.html">Document checklist</a></li><li><a href="pricing.html">Fee quote</a></li></ul></div>
+      <div><p class="foot-h">Office</p><ul><li>2210 Fernwood Avenue, Suite 4</li><li>Boise, ID 83702</li><li>(208) 555-0147</li><li><a href="mailto:hello@ledgerwisecpa.com">hello@ledgerwisecpa.com</a></li><li>Mon–Fri 8:30 am–5 pm MT</li></ul></div>
+    </div>
+    <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=ledgerwise">Ember Codes</a>. Ledgerwise CPA is not a real business; people, fees, reviews and contact details are samples, and nothing here is tax advice. <a href="credits.html">Photo credits</a>.</span><span>&copy; <span id="year">2026</span> Ember Codes</span></div>
+  </div>
+</footer>
+<script type="application/json" id="deadlines-data">[{"date": "2026-12-31", "short": "year-end moves", "title": "Last day for 2026 charitable gifts and 401(k) deferrals"}, {"date": "2027-01-15", "short": "Q4 estimated tax", "title": "Fourth-quarter 2026 estimated tax payment"}, {"date": "2027-02-01", "short": "W-2s and 1099s due", "title": "W-2s and 1099-NECs due to workers and the IRS"}, {"date": "2027-03-15", "short": "S corp and partnership returns", "title": "S corporation and partnership returns (Forms 1120-S and 1065)"}, {"date": "2027-04-15", "short": "Tax Day", "title": "Individual returns (Form 1040) and Idaho returns, or an extension"}, {"date": "2027-06-15", "short": "Q2 estimated tax", "title": "Second-quarter 2027 estimated tax payment"}, {"date": "2027-09-15", "short": "Q3 estimated tax", "title": "Third-quarter 2027 estimated tax; extended business returns"}, {"date": "2027-10-15", "short": "extended returns", "title": "Extended individual returns (Form 1040)"}]</script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
